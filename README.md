@@ -39,7 +39,7 @@ const jay = {
   role: "AI Full Stack Developer",
   education: "B.Tech CSE @ VIT Pune 🎓",
   graduation: 2028,
-  cgpa: "8.83 / 10",
+  cgpa: "8.81 / 10",
   location: "Pune, India 🇮🇳",
 
   languages: [
@@ -89,7 +89,7 @@ const jay = {
 
 | 🏫 Institution | 🎯 Degree | 📅 Duration | 📊 CGPA |
 |:---|:---|:---:|:---:|
-| **Vishwakarma Institute of Technology, Pune** | B.Tech – Computer Science Engineering | 2024–2028 | **8.83/10** |
+| **Vishwakarma Institute of Technology, Pune** | B.Tech – Computer Science Engineering | 2024–2028 | **8.81/10** |
 
 <div align="center">
 
@@ -576,34 +576,3 @@ A student-focused mobile application that allows users to manage notes, share st
 </div>
 
 ---
-
-# 🌐 Let's Connect
-
-<div align="center">
-
-### 🤝 Open to collaborations, internships and software engineering opportunities.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/jay-rathi-8128a036b/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/jayrathi77">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/JayRathi77/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="mailto:jayrathi122@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=Thanks+for+visiting+my+profile!;Let's+Connect+and+Build+Together;Happy+Coding!"/>
-
-### ⭐ If you like my work, consider giving my repositories a star!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:06B6D4,50:2563EB,100:0F172A"/>
-
-</div>
