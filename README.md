@@ -94,7 +94,7 @@ const jay = {
 <div align="center">
 
 <img src="https://img.shields.io/badge/VIT_PUNE-2563EB?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/CGPA-8.83%2F10-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-8.81%2F10-16A34A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Graduation-2028-7C3AED?style=for-the-badge"/>
 
 </div>
@@ -232,7 +232,7 @@ const jay = {
 
 ---
 
-# 🧠 Competitive Programming
+# 🧠 Leetcode profile
 
 <div align="center">
 
@@ -553,13 +553,11 @@ A student-focused mobile application that allows users to manage notes, share st
 
 | | Learning Area |
 |:---:|:---|
-| 🏗️ | System Design and Scalable Backend Architecture |
 | 🤖 | Generative AI and LLM Applications |
 | 🔍 | Advanced RAG and Vector Search |
-| 🧠 | Data Structures and Algorithms |
 | 📊 | Machine Learning and Data Science |
 | ⚙️ | REST API Design and Backend Engineering |
-| 🚀 | Agentic AI Applications |
+
 
 ---
 
